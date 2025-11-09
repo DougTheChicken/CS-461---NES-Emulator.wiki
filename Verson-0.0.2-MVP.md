@@ -8,7 +8,7 @@ Good resource for approaching some of the problems: https://yizhang82.dev/blog/n
 Feature Ideas
 CPU
 1. Opcodes Table
-2. Chris: Work on core loop
+2. Chris: Work on core timing to enable initial instruction loop
 
 PPU
 1. ?
