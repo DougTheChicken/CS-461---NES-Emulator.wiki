@@ -6,7 +6,7 @@ The first layers can be tested through terminal-based or other simple UI before 
 Feature Ideas
 CPU
 1. Opcodes Table
-2. ?
+2. Chris: Work on core loop
 
 PPU
 1. ?
