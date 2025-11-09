@@ -3,6 +3,8 @@ Requirements
 If the system only does one thing, this version should just about do it - albeit in a rough, bug-laden manner. None of this has to be pretty.  You don't have to have fancy graphics, or even graphics at all.
 The first layers can be tested through terminal-based or other simple UI before the other layers are built.
 
+Good resource for approaching some of the problems: https://yizhang82.dev/blog/nes
+
 Feature Ideas
 CPU
 1. Opcodes Table
