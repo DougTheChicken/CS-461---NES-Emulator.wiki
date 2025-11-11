@@ -11,4 +11,4 @@ This emulator is a project for Oregon State University's 2025-2026 Computer Scie
 4. **[Version 0.0.2 MVP](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Verson-0.0.2-MVP)**
 5. **[Resources](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Resources)**
 
-## 
+<!-- add high level overview of the project -->
