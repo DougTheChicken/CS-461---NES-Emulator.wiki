@@ -7,6 +7,7 @@ This emulator is a project for Oregon State University's 2025-2026 Computer Scie
 2. **[Installation](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Installation)**
 3. **[Emulated Hardware](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Emulated-Hardware)**
    - _**[Central Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Central-Processing-Unit)**_
+   - _**[Picture Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Picture-Processing-Unit)**_
 4. **[Version 0.0.2 MVP](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Verson-0.0.2-MVP)**
 5. **[Resources](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Resources)**
 
