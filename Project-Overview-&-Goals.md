@@ -1,4 +1,4 @@
-_Owner: Chris Blum| Last updated: 2026-01-10 | Status: Fiunal_
+_Owner: Chris Blum| Last updated: 2026-01-10 | Status: Final_
 
 # Project Overview & Goals
 
