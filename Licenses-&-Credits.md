@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Tyler Grzymalski | Last updated: 2026-01-11 | Status: Draft_
 
 # Licenses & Credits
 
@@ -6,7 +6,9 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 Third-party dependencies, licenses, and attributions.
 
 ## Third-party dependencies
-- TBD
+- CMake
+- SDL2
+- googletest
 
 ## Licenses
 - TBD
