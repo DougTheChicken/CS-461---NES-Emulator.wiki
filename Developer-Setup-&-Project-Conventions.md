@@ -12,17 +12,13 @@ _Owner: Christopher Blum| Last updated: 2026-01-11 | Status: Draft_
 5. Run tests
 
 ## Prerequisites
-- Runtime(s): TBD
-- Package manager(s): TBD
-- Database(s): TBD
-- Tooling (Docker/Make/etc.): TBD
-
-## Tech
+- **Operating Systems:** Windows, MacOS or Linux
 - **Language:** C++20
 - **Build:** CMake (+ Makefile shim)
 - **Window/Input/Rendering:** SDL2
 - **CI:** GitHub Actions (Linux/macOS/Windows)
 - **Tests:** simple placeholder test binary
+
 
 ## Quick Start
 
