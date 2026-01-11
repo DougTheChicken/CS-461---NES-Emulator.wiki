@@ -1,12 +1,12 @@
 # Hardware At A Glance
 This page acts as a quick overview of the hardware being emulated in this project. Detailed pages will be added and linked as development progresses.
 
-## CPU
+## CPU - _**[Central Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Central-Processing-Unit)**_
 Goal - Emulate the NES\'s 8-bit 6502 processor, handling all the instructions, addressing modes, and interrupt handling to run the game logic.
 ### Cycle-Accurate Emulation
 Quality of Life Goal - Ensure timing is precise for each instructions cycle, emulating the NES hardware at a low level for highly accurate performance.
 
-## PPU
+## PPU - _**[Picture Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Picture-Processing-Unit)**_
 Goal - Emulate the Picture Processing Unit to render sprites, backgrounds, and manage the memory for video output.
 ### CRT Display Functionality
 Quality of Life Goal - CRT TVs were commonly used with early game systems like the NES. Developers of these early games even designed visuals to take advantage of the blurred effect the CRT display gave. While the emulator will work perfectly fine without this stretch goal, the nostalgic factor that many users look for in these types of emulators would be lost without this filter.
