@@ -77,5 +77,5 @@ TBD
 ## Wiki editing workflow 
 - All wiki edits happen in GitHub UI 
 - Revision history managed automatically by GitHub wiki capabilities
-- Page ownership is volunteer-based and subject to change 
+- Page ownership is volunteer-based and subject to change based on most recent editor's preferences
 
