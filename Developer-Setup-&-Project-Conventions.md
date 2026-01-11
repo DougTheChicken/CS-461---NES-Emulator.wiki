@@ -8,8 +8,9 @@ _Owner: Christopher Blum| Last updated: 2026-01-11 | Status: Draft_
 1. Clone the repo
 2. Install prerequisites
 3. Configure environment
-4. Run locally
-5. Run tests
+4. Build locally
+5. Run locally
+6. Run tests
 
 ## Prerequisites
 - **Operating Systems:** Windows 10+, MacOS 12+, and Linux kernel 5.15+
