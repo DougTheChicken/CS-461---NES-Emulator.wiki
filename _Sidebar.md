@@ -15,10 +15,10 @@
 - [Licenses & Credits](<Licenses & Credits>)
 - [Glossary](<Glossary>)
 - [FAQ](<FAQ>)
-- [Development Team](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Development-Team)**
-- [Installation](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Installation)**
-- [Emulated Hardware](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Emulated-Hardware)**
-- [Central Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Central-Processing-Unit)**_
-- [Picture Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Picture-Processing-Unit)**_
-- [Version 0.0.2 MVP](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Verson-0.0.2-MVP)**
-- [Resources](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Resources)**
+- [Development Team](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Development-Team)
+- [Installation](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Installation)
+- [Emulated Hardware](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Emulated-Hardware)
+- [Central Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Central-Processing-Unit)
+- [Picture Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Picture-Processing-Unit)
+- [Version 0.0.2 MVP](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Verson-0.0.2-MVP)
+- [Resources](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Resources)
