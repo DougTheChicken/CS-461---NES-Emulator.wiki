@@ -59,12 +59,29 @@ cmake --build build --config Release
 ```
 
 ## Run locally
+### macOS and Linux
 ```bash
-# start deps
-TBD
+cd CS-461---NES-Enulator
+cmake-build-debug/nes_emu <path to game ROM>
+```
 
-# run app
-TBD
+### Windows
+PowerShell:
+```pwsh
+./build/src/Release/nes_emu.exe <path to game ROM>
+```
+
+## Run test ROM locally
+### macOS and Linux
+```bash
+cd CS-461---NES-Enulator
+cmake-build-debug/nes_emu tests/test_roms/nestest/nestest.nes
+```
+
+### Windows
+PowerShell:
+```pwsh
+./build/src/Release/nes_emu.exe tests/test_roms/nestest/nestest.nes
 ```
 
 ## Repo layout (conventions)
