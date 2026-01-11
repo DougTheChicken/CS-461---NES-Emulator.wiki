@@ -5,12 +5,6 @@ This NES emulator is a project for Oregon State University's 2025-2026 Computer 
 ## Table of Contents
 - [Project Overview & Goals](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Project-Overview-&-Goals)
   - A one-page summary of the problem the NES emulator addresses, who benefits, and success criteria.
-1. **[Development Team](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Development-Team)**
-2. **[Installation](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Installation)**
-3. **[Emulated Hardware](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Emulated-Hardware)**
-   - _**[Central Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Central-Processing-Unit)**_
-   - _**[Picture Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Picture-Processing-Unit)**_
-4. **[Version 0.0.2 MVP](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Verson-0.0.2-MVP)**
-5. **[Resources](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Resources)**
 
-<!-- add high level overview of the project -->
+- [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
+  - How to get started building and running NES Emulator
