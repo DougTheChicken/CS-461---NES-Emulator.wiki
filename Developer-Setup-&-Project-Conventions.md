@@ -85,10 +85,10 @@ PowerShell:
 ```
 
 ## Repo layout (conventions)
-- `/src`: TBD
-- `/docs`: TBD
-- `/scripts`: TBD
-- `/infra`: TBD
+LICENSE : license information
+- `/src`: source code
+- `/include`: header files 
+- `/tests`: test scripts and ROMs
 
 
 ## Wiki editing workflow 
