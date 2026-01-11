@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Christopher Blum| Last updated: 2026-01-11 | Status: Draft_
 
 # Requirements & Scope
 
@@ -6,26 +6,37 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 ## Condensed requirements
 ### Functional requirements
-1. TBD
-2. TBD
-3. TBD
+1. Launch new game sessions
+2. Browse list of available game ROMs to launch
+3. Pause, reset, and close game sessions
+4. Restore input and video configuration settings between sessions
+
 
 ### Non-functional requirements (metrics)
-- Responsiveness: TBD
-- Reliability: TBD
-- Scale / projected users: TBD
-- Security baseline: TBD
+- Responsiveness: 60 frames per second on contemporary consumer computers
+- Reliability: Ability to start, stop, and restart a ROM without any destablizing behaviors
+- Scale / projected users: N/A - NES Emulator is a single-user, locally-executed application on all operating systems
+- Security baseline: N/A - Beyond basic stability, NES Emulator runs locally in low-privilege mode with no direct access to sensitive information. 
 
 ## Key user stories
-- As a **TBD**, I want **TBD**, so that **TBD**.
-- As a **TBD**, I want **TBD**, so that **TBD**.
+- As a ROM owner, I want to be able to put my ROM files on my operating system and have NES emulator see them as a list.
+- As a game player, I want to be able to launch NES Emulator and play a game from a ROM file name provided on the command line.
+- As a game player, I want to be able to launch NES Emulator and play a game from a list of games.
+- As a game player, I want to reset the console using the existing ROM to address in any ROM-level freezes.
+- As a game player, I want to stop the console at any time without damage to the ROM file.
+- As a game player, I want to stop playing mid-game and select a different game from my game library.
 
 ## Scope
 ### In-scope (this term)
-- TBD
+- Launch ROM files and play them on at least two operating systems.
+- Full video and audio fidelity to original game experience.
+
 
 ### Out-of-scope
-- TBD
+- Game ROM list and random-access to ROM list for launch next game (and all associated features).
 
 ## Project risks (high-level)
-- Risk: TBD → Mitigation: see [Risk Register & Mitigations](<Risk Register & Mitigations>)
+- Risk: Full NES feature emulation 
+- Risk: Memory mapper complexities
+- Risk: Full CPU instruction emulation
+- Risk: All four APU channels correctly emulated
