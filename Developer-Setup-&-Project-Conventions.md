@@ -12,15 +12,12 @@ _Owner: Christopher Blum| Last updated: 2026-01-11 | Status: Draft_
 5. Run tests
 
 ## Prerequisites
-- **Operating Systems:** Windows, MacOS or Linux
+- **Operating Systems:** Windows 10+, MacOS 12+, and Linux kernel 5.15+
 - **Language:** C++20
 - **Build:** CMake (+ Makefile shim)
 - **Window/Input/Rendering:** SDL2
-- **CI:** GitHub Actions (Linux/macOS/Windows)
-- **Tests:** simple placeholder test binary
 
-
-## Quick Start
+## Clone and setup
 
 ### macOS
 ```bash
@@ -60,18 +57,6 @@ cmake --build build --config Release
 ./build/tests/Release/tests.exe
 ```
 
-
-## Clone and setup
-```bash
-git clone TBD
-cd TBD
-TBD
-```
-
-## Environment variables
-- `TBD` = TBD
-- `TBD` = TBD
-
 ## Run locally
 ```bash
 # start deps
@@ -86,6 +71,7 @@ TBD
 - `/docs`: TBD
 - `/scripts`: TBD
 - `/infra`: TBD
+
 
 ## Wiki editing workflow (optional but recommended)
 - Decide whether edits happen in GitHub UI or via a local git workflow.
