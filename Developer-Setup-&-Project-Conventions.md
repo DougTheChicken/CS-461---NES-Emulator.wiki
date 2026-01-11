@@ -74,7 +74,8 @@ TBD
 - `/infra`: TBD
 
 
-## Wiki editing workflow (optional but recommended)
-- Decide whether edits happen in GitHub UI or via a local git workflow.
-- If using git locally, clone the wiki repo and push changes to the default branch to publish.
+## Wiki editing workflow 
+- All wiki edits happen in GitHub UI 
+- Revision history managed automatically by GitHub wiki capabilities
+- Page ownership is volunteer-based and subject to change 
 
