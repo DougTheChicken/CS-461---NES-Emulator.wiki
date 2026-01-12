@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Christopher Blum | Last updated: 2026-01-12 | Status: Draft_
 
 # System Design (with diagrams)
 
