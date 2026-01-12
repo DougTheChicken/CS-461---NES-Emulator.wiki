@@ -23,7 +23,10 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 6. APU sends sound output via the audio output functions
 7. PPU sends frames to the screen via display output functions.
 
-## Diagrams
+## Diagram
+
+The following high-level user interaction diagram reflects a familiar NES console experience loop.
+
 <img width="1714" height="480" alt="User Interaction UML Diagram" src="https://github.com/user-attachments/assets/62441e99-0e22-4e4a-aa06-b5851a3f3993" />
 
 ## Key assumptions
