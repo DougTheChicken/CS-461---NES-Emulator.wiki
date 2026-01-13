@@ -13,7 +13,7 @@ Third-party dependencies, third-party licenses, first-party license, and attribu
 ## Third-party Licenses
 - TBD
 
-- First-party license
+## First-party license
 AGPLv3
 
 ## Credits / attributions
