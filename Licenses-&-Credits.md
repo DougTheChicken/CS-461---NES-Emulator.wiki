@@ -14,5 +14,8 @@ Third-party dependencies, licenses, and attributions.
 - TBD
 
 ## Credits / attributions
-- TBD
-
+- Theodore Morgan
+- Marie Escapita
+- Rebecca Charles
+- Tyler Grzymalski
+- Christopher Blum
