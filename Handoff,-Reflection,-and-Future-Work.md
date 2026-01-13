@@ -1,14 +1,13 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Theodore Morgan | Last updated: 2026-01-13 | Status: Final_
 
 # Handoff, Reflection, and Future Work
 
-> Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
-
 ## Limits of the current build
-- TBD
+- First build has no audio or visual output and only dumps logs into the terminal.
+- There is no dedicated UI
 
 ## If we had two more weeks
-- TBD
+- Add rough display output for demo and added ROM selection file popup
 
 ## Tips for the next team
 - Start with: [Home](<Home>) and [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
