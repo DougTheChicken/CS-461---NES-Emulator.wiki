@@ -1,4 +1,4 @@
-_Owner: Tyler Grzymalski | Last updated: 2026-01-11 | Status: Draft_
+_Owner: Tyler Grzymalski | Last updated: 2026-01-13 | Status: Finished
 
 # Licenses & Credits
 
