@@ -1,31 +1,53 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Theodore Morgan | Last updated: 2026-01-013 | Status: Final_
 
 # Release Plan & Notes (milestones/demos)
 
-> For each milestone: what’s new, how to try it, and known issues. Helps you plan demos, communicate change, and track progress over the term.
-
 ## Milestones
-### Milestone 1 — TBD (Target: YYYY-MM-DD)
+### ROM component implementation finished — In progress (Target: 2026-01-18)
 **What’s new**
-- TBD
+- ROM class and all associated functions are fully implemented
+- ROM class is added to main program loop
+- ROM class is called where needed (main loop, CPU)
 
 **How to try it**
-1. TBD
-2. TBD
+1. Compile the program
+2. Check output to see that the ROM is successfully loaded
+3. Run ROM tests to verify functionality
 
 **Known issues**
-- TBD
+- ROM is not used past the first load since the CPU is not fully implemented
 
-### Milestone 2 — TBD (Target: YYYY-MM-DD)
+### RAM component implementation finished — In progress (Target: 2026-01-25)
 **What’s new**
-- TBD
+- RAM class and all associated functions are fully implemented
+- RAM class is added to main program loop and in CPU
+- RAM class is called where needed in CPU
+- RAM is reset correctly where needed
 
 **How to try it**
-1. TBD
-2. TBD
+1. Compile the program
+2. Check output to see that the RAM is successfully reset at the start and is used during CPU instructions
+3. Run RAM tests to verify functionality
 
 **Known issues**
-- TBD
+- Use is limited and not fully used in main program due to CPU not being finished
+
+### CPU component implementation finished (100% accurate emulation of instructions) — In progress (Target: 2026-02-01)
+**What’s new**
+- CPU class and all associated functions are fully implemented
+- CPU class is added to main program loop and called where needed
+- CPU class integrates with the clock
+- ROM is now used
+- RAM is now used
+
+**How to try it**
+1. Compile the program
+2. Check output to see that the CPU is successfully loading instructions and executing them
+3. Run CPU tests to verify functionality
+4. Run test ROM to verify full accuracy
+
+**Known issues**
+- N/A
 
 ## Demo readiness checklist (per milestone)
 - [ ] Tests passing
