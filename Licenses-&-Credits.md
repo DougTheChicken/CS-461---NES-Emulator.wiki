@@ -1,4 +1,4 @@
-_Owner: Tyler Grzymalski | Last updated: 2026-01-13 | Status: Final
+_Owner: Tyler Grzymalski | Last updated: 2026-01-13 | Status: Final_
 
 # Licenses & Credits
 
