@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Theodore Morgan | Last updated: 2026-01-13 | Status: Final_
 
 # Team Standards for Development
 
