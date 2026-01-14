@@ -126,3 +126,67 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 - **Consequences:** Requires clear documentation of decisions for asynchronous participants.
 
 ---
+
+### 01-12-2026 — Sprint Ordering Strategy
+- **Owner:** TBD
+- **Question:** In what order should emulator components be implemented across sprints?
+- **Options considered:**  
+  A) Frontend first (UI/PPU/APU)  
+  B) Mixed frontend and backend each sprint  
+  C) Backend first, frontend second, polish last
+- **Decision:** C) Backend first, frontend second, polish last
+- **Why:** Completing ROM, RAM, and CPU first establishes a correct execution foundation before adding rendering and audio complexity.
+- **Consequences:** No visual output in early sprints, but reduced rework and clearer debugging.
+
+---
+
+### 01-12-2026 — MVP vs Alpha Definition
+- **Owner:** TBD
+- **Question:** What is the distinction between MVP and Alpha for this project?
+- **Options considered:**  
+  A) MVP and Alpha are the same  
+  B) MVP requires full UI and controller support  
+  C) MVP focuses on correctness; Alpha focuses on usability
+- **Decision:** C) MVP focuses on correctness; Alpha focuses on usability
+- **Why:** The MVP validates core emulation correctness, while the Alpha adds broader ROM support and basic usability.
+- **Consequences:** Alpha may lack polish but demonstrates functional completeness.
+
+---
+
+### 01-12-2026 — Emulation Accuracy Goal
+- **Owner:** TBD
+- **Question:** What level of emulation accuracy is required?
+- **Options considered:**  
+  A) Best-effort execution  
+  B) Partial instruction correctness  
+  C) 100% accurate CPU instruction emulation
+- **Decision:** C) 100% accurate CPU instruction emulation
+- **Why:** Accuracy is essential for reliable ROM execution and is a stated project milestone.
+- **Consequences:** Increases implementation and testing effort but ensures correctness.
+
+---
+
+### 01-12-2026 — Deferred Features at Alpha
+- **Owner:** TBD
+- **Question:** Which features are intentionally deferred beyond Alpha?
+- **Options considered:**  
+  A) All features completed by Alpha  
+  B) Defer UI polish only  
+  C) Defer controller support, save states, and advanced UI features
+- **Decision:** C) Defer controller support, save states, and advanced UI features
+- **Why:** Deferring non-core features allows focus on correctness and ROM compatibility.
+- **Consequences:** Alpha is playable but incomplete from a user-experience perspective.
+
+---
+
+### 01-12-2026 — Testing Schedule
+- **Owner:** TBD
+- **Question:** When should comprehensive testing be emphasized?
+- **Options considered:**  
+  A) Only during early development  
+  B) Equally across all sprints  
+  C) Focused testing sprint after feature completion
+- **Decision:** C) Focused testing sprint after feature completion
+- **Why:** Concentrating testing after full instruction and component coverage allows meaningful validation using test ROMs.
+- **Consequences:** Bugs may surface later but can be addressed systematically.
+
