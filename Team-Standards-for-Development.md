@@ -2,54 +2,66 @@ _Owner: Theodore Morgan | Last updated: 2026-01-13 | Status: Final_
 
 # Team Standards for Development
 
-- A concise summary of the most important working rules for your team, especially as they apply to development. Should cover:
-  - Team Communication Standards – Concise summary of 461 policy. Update if necessary.
-  - Coding Standards – language/style guides, linting, formatting, comments, etc.
-  - Testing Plan & How to Run Tests – What you test (unit, integration, manual checks), test data, and how to run everything.
-  - Branching & Release – git flow, versioning, tagging, release checklist.
-  - Coding Review – when and how is code reviewed, using pull-requests, formal review sessions, pair-programming, etc.
-  - CI/CD – policy and pipeline overview, who builds what and when, what runs where.
-
-## Team Communication Standards (461 policy summary)
-- Primary channel: TBD
-- Response expectations: TBD
-- Meeting cadence: TBD
-- Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
+## Team Communication Standards
+- **Primary channel**: Discord
+- **Response expectations**: within 48 hours, 24 hours if the deadline is less than 48 hours away
+- **Meeting cadence**: Async messaging throughout the week, sync meeting before all major deadlines
 
 ## Coding Standards
-- Languages & style guides: TBD
-- Formatting: TBD
-- Linting: TBD
-- Commenting & documentation: TBD
-- Static analysis: TBD
+- **Languages**: C++20
+- **Style**: Default CLion config for style checking
+- **Formatting**: General "make it readable" rules. Checks will be made when PR is submitted
+- **Linting**: Default CLion config for linting checking
+- **Commenting & documentation**: Wiki will be kept up to date during development by whoever pushes the changes after PR is accepted
+- **Static analysis**: Clang duing CMake
 
 ## Testing Plan & How to Run Tests
 ### What we test
-- Unit tests: TBD
-- Integration tests: TBD
-- Manual checks / smoke tests: TBD
-
-### Test data
-- Seed data strategy: TBD
-- Fixtures strategy: TBD
-- Sensitive data policy: TBD
+- **Unit tests**: Done via googletest using testing ROMs before any PR is accepted
+- **Manual checks / smoke tests**: Run by whoever is testing a PR to varify change works as intended
+- **Test data**: Test ROMs obtained from [NESdev wiki] (https://www.nesdev.org/wiki/Emulator_tests)
 
 ### How to run tests
+##### Ubuntu
 ```bash
-# unit
-TBD
+sudo apt-get update && sudo apt-get install -y libsdl2-dev cmake g++ libgtest-dev libgmock-dev
+sudo cmake -S /usr/src/googletest -B /tmp/build-gtest
+sudo cmake --build /tmp/build-gtest --config Release
+sudo cmake --install /tmp/build-gtest
+make build
+make run
+make test
+```
 
-# integration
-TBD
+##### macOS
+```
+brew install sdl2 cmake googletest
+make build
+make run
+make test
+```
 
-# full suite
-TBD
+##### Windows
+``` Powershell
+cd C:\
+git clone https://github.com/microsoft/vcpkg.git
+C:\vcpkg\bootstrap-vcpkg.bat
+C:\vcpkg\vcpkg install sdl2:x64-windows gtest:x64-windows
+C:\vcpkg\vcpkg integrate install
+Switch to local project directory
+choco install -y cmake
+cmake -S . -B build `
+  -G "Visual Studio 17 2022" -A x64 `
+  -DBUILD_TESTING=ON `
+  -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake
+cmake --build build --config Release
+./build/src/Release/nes_emu.exe
+./build/tests/Release/tests.exe
 ```
 
 ## Branching & Release
-- Branch model (e.g., trunk-based or GitFlow): TBD
-- Branch naming: TBD
-- Versioning/tagging: TBD
+- Branch model: Trunk-Based Development
+- Branch naming: feature-x, bugfix-x, issue-x, and main
 - Release checklist:
   - [ ] Build
   - [ ] Lint/format
@@ -58,13 +70,13 @@ TBD
   - [ ] Release notes updated
 
 ## Coding Review
-- PR required: TBD
-- Required approvals: TBD
+- PR required: Yes
+- Required approvals: At least 1 other member must approve before PR is accepted
 - Review checklist: correctness, tests, security, maintainability
-- When pair-programming is used: TBD
+- When pair-programming is used: Devs are encouraged to join Discord VC while writing code for others to join in.
 
 ## CI/CD
-- Pipeline triggers: TBD
-- Stages: build → lint → test → package → deploy (if any)
-- Environments: dev/staging/prod (if any)
-- Ownership: TBD
+- Pipeline triggers: PR merge
+- Stages: build → lint → test → Deply/Run
+- Toolchain: GitHub Actions
+- Environments: Windows, MacOS, Linux (Ubuntu)
