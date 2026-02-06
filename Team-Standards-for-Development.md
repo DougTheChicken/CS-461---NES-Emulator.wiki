@@ -63,7 +63,7 @@ cmake --build build --config Release
 - Branch model: Trunk-Based Development
 - Branch naming: feature-x, bugfix-x, issue-x, and main
 - Release checklist:
-  - [ ] Build
+  - [x] Build
   - [ ] Lint/format
   - [ ] Test suite
   - [ ] Demo script updated
