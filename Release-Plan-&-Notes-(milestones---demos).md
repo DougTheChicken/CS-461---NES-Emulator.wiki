@@ -1,9 +1,9 @@
-_Owner: Theodore Morgan | Last updated: 2026-01-013 | Status: Final_
+_Owner: Theodore Morgan | Last updated: 2026-02-05 | Status: Final_
 
 # Release Plan & Notes (milestones/demos)
 
 ## Milestones
-### ROM component implementation finished — In progress (Target: 2026-01-18)
+### ROM component implementation finished — **Done!** (Target: 2026-01-18)
 **What’s new**
 - ROM class and all associated functions are fully implemented
 - ROM class is added to main program loop
@@ -17,7 +17,7 @@ _Owner: Theodore Morgan | Last updated: 2026-01-013 | Status: Final_
 **Known issues**
 - ROM is not used past the first load since the CPU is not fully implemented
 
-### RAM component implementation finished — In progress (Target: 2026-01-25)
+### RAM component implementation finished — **Done!** (Target: 2026-01-25)
 **What’s new**
 - RAM class and all associated functions are fully implemented
 - RAM class is added to main program loop and in CPU
@@ -32,7 +32,7 @@ _Owner: Theodore Morgan | Last updated: 2026-01-013 | Status: Final_
 **Known issues**
 - Use is limited and not fully used in main program due to CPU not being finished
 
-### CPU component implementation finished (100% accurate emulation of instructions) — In progress (Target: 2026-02-01)
+### CPU component implementation finished (100% accurate emulation of instructions) — In progress (Target: 2026-02-12)
 **What’s new**
 - CPU class and all associated functions are fully implemented
 - CPU class is added to main program loop and called where needed
@@ -49,8 +49,24 @@ _Owner: Theodore Morgan | Last updated: 2026-01-013 | Status: Final_
 **Known issues**
 - N/A
 
+### APU component implementation finished — In progress (Target: 2026-02-12)
+**What’s new**
+- APU class and all associated functions are fully implemented
+- APU class is added to main program loop and called where needed
+- APU class integrates with the CPU
+- APU pulse audio channel 1 added
+
+**How to try it**
+1. Compile the program
+2. Check output to see that the CPU is successfully loading instructions and executing them
+3. Run CPU tests to verify functionality
+4. Run test ROM to verify full accuracy
+
+**Known issues**
+- Only partially implemented right now. More work needs to be done to finish it on time.
+
 ## Demo readiness checklist (per milestone)
-- [ ] Tests passing
-- [ ] Demo script updated: [Demo Scripts](<Demo Scripts>)
-- [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
+- [x] Tests passing
+- [x] Demo script updated: [Demo Scripts](<Demo Scripts>)
+- [x] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
 
