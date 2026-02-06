@@ -1,16 +1,16 @@
-_Owner: Theodore Morgan | Last updated: 2026-01-13 | Status: Final_
+_Owner: Theodore Morgan | Last updated: 2026-02-05 | Status: Final_
 
 # Handoff, Reflection, and Future Work
 
 ## Limits of the current build
-- First build has no audio or visual output and only dumps logs into the terminal.
+- The first build has no audio or visual output and only dumps logs into the terminal. Audio is almost done however.
 - There is no dedicated UI
 
 ## If we had two more weeks
-- Add rough display output for demo and added ROM selection file popup
+- Add basic UI and finish the rest of the audio channels
 
 ## Tips for the next team
-- Start with: [Home](<Home>) and [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
-- Review: [Decision Log (short design notes)](<Decision Log (short design notes)>) and [Risk Register & Mitigations](<Risk Register & Mitigations>)
-- Use: [Demo Scripts](<Demo Scripts>) as acceptance checks
+- Run all tests and make sure they pass; fix what is not working, as that was likely left unfinished due to time consteants.
+- Add in the UI
+- Make sure all NES test ROMs pass all tests
 
