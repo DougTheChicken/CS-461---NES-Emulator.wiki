@@ -19,6 +19,7 @@
 - [Installation](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Installation)
 - [Emulated Hardware](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Emulated-Hardware)
 - [Central Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Central-Processing-Unit)
+- [Audio Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Audio-Processing-Unit
 - [Picture Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Picture-Processing-Unit)
 - [Version 0.0.2 MVP](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Verson-0.0.2-MVP)
 - [Resources](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Resources)
