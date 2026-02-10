@@ -6,8 +6,8 @@ The NES APU provides 5 audio channels: two pulse channels (square wave), one tri
 
 This project models the APU with a single header and implementation pair:
 
-- `/Users/chris/dev/c/CS-461---NES-Emulator/include/nes/apu.hpp`
-- `/Users/chris/dev/c/CS-461---NES-Emulator/src/nes/apu.cpp`
+- include/nes/apu.hpp
+- src/nes/apu.cpp
 
 The header defines eight distinct classes that correspond to the hardware blocks. The implementation follows the NESDev timing model and register map.
 
@@ -33,7 +33,7 @@ The header defines eight distinct classes that correspond to the hardware blocks
 * Pitch behavior sweeps up or down based on which of the two pulse channels is in operating.
 * Relies on a 3-bit shift counter creating a 1-2-4-8 duration change which controls the rate of pitch sweep.
 * Pulse 1 uses ones' complement negation; Pulse 2 uses twos' complement negation.
-* Mutes if target period exceeds `FF` or base period is below 8; updates only when enabled and `shift != 0`.
+* Mutes if target period causes sound to be outside audible range; updates only when enabled and necessary .
 
 4. LengthCounter - A standalone helper class used by Noise, PulseChannel, and Triangle classes to define the duration of a sound to be played.
 * A table of 32 duration values provides a variety of non-linear durations.
@@ -46,7 +46,7 @@ The header defines eight distinct classes that correspond to the hardware blocks
 * Clock function to operate every other CPU cycle.
 * Consumes pulse-width, duration, volume, sweep, and halt information from registers.
 * Instantiates one SweepUnit, Envelope, and LengthCounter class each from CPU-provided registers.
-* Output is silenced if disabled, length is zero, duty output is 0, timer period < 8, or sweep muting is triggered.
+* Output is silenced if disabled, length is zero, width is 0, frequency is outside audible range, or sweep muting is triggered.
 
 6. Triangle - A triangle (like a saw-tooth) wave channel that sweeps up and down at a constant linear rate defined by a sequence table.
 * APU class instantiates a single Triangle class channel.
@@ -55,7 +55,7 @@ The header defines eight distinct classes that correspond to the hardware blocks
 
 7. Noise - A pseudo-random noise channel using a 15-bit linear feedback shift register (LFSR).
 * Timer is selected from a 16-entry period table and ticks every other CPU cycle.
-* Mode flag selects between long and short LFSR taps (bit 1 vs bit 6).
+* Mode flag selects between long and short LFSR taps (bit 1 vs bit 6: bit positions that affect the next state).
 * Uses Envelope and LengthCounter for volume and duration.
 
 8. DeltaModulationChannel (DMC) - One channel for playing audio samples using delta modulation (a stream of 1-bit deltas).
