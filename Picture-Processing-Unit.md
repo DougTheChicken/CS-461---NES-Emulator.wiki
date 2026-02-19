@@ -3,12 +3,12 @@ The graphics processor used in the NES. This hardware is responsible for renderi
 
 ## In Development
 * PPU Rendering Output: Link this to the UI implementation (Assigned to: [Tyler](https://www.google.com/search?q=https://github.com/tgrzymalski)).   
-
-* Frame Buffer Handling: Logic to generate pixels and send them to the [SDL2](https://www.libsdl.org/) framebuffer.   
-
 * Scrolling Capabilities: Implementation of scrolling for dynamic screen movement (e.g., Super Mario Bros.).   
 
+## Completed
 * DMA Access: Direct Memory Access for high-speed sprite data transfers.
+
+* Frame Buffer Handling: Logic to generate pixels and send them to the [SDL2](https://www.libsdl.org/) framebuffer.   
 
 ## Functions
 * Memory Architecture
