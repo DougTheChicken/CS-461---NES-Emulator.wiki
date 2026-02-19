@@ -6,6 +6,7 @@ The NES APU provides 5 audio channels: two pulse channels (square wave), one tri
 
 ## In Development
 
+* SDL audio output
 * Unit tests 
 * apu_test ROM tests
 * apu_mixer tests
