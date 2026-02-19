@@ -4,6 +4,27 @@ Reference: [NESDev APU](https://www.nesdev.org/wiki/APU)
 
 The NES APU provides 5 audio channels: two pulse channels (square wave), one triangle wave channel, one noise channel, and one channel for playing audio samples (DMC).
 
+## In Development
+
+* Unit tests 
+* apu_test ROM tests
+* apu_mixer tests
+* APU audio sound tests
+
+## Completed
+
+* APU modeling
+* Core APU function implementation
+* APU wiring to console memory
+* Envelope implementation
+* Length Counter implementation
+* Sweep Unit implementation
+* Pulse Channels implementation
+* Noise Channel implementation
+* Triangle Channel implementation
+* Delta Modulation Channel (DMC) implementation
+* Mixer implementation
+
 This project models the APU with a single header and implementation pair:
 
 - include/nes/apu.hpp
