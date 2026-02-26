@@ -8,6 +8,14 @@ The graphics processor used in the NES. This hardware is responsible for renderi
 ## Completed
 * DMA Access: Direct Memory Access for high-speed sprite data transfers.
 
+* PPU class and associated SpritePipeline, BackgroundPipeline, and Scalene helper classes defined and fully implemented
+
+* Register writes from Memory class implemented
+
+* Framebuffer from PPU exposed to console for output
+
+* Console step function includes three PPU calls per CPU call in accordance with NES hardware behavior
+
 * Frame Buffer Handling: Logic to generate pixels and send them to the [SDL2](https://www.libsdl.org/) framebuffer.   
 
 ## Functions
@@ -24,3 +32,10 @@ The graphics processor used in the NES. This hardware is responsible for renderi
 > * Memory-Mapped I/O: Initial setup for the CPU-to-PPU communication bridge via the 000–007 address range.
 
 > * Internal Latches: Implementation of the w (write toggle), v (current VRAM address), and t (temporary VRAM address) registers essential for [PPU scrolling](https://www.nesdev.org/wiki/PPU_scrolling) logic.
+
+* Class Structure
+We implement the Picture Processing Unit as four classes. The PPU class defines its step function, reset, and. register reads and writes, including its indirect CPU interface and its bus read and write functions. The CPU reads and writes to Memory and the PPU consumes its instructions via Memory, not through a closely-coupled relationship with the CPU. The PPU is capable of declaring a non-maskable interrupt for the CPU to handle. 
+
+The Scanline class represent the work that the NES does to prepare to draw the NEXT row of pixels on the screen. The NES can have a backdrop color, pixels from background images, and pixels from up to 8 sprites on each scanline. When the PPU steps, it evaluates the sprites that intersect with the scanline, fetches those that hit, and selects to render the pixels of those sprites that correspond to exactly that scanline within the sprite itself. On the next scanline, it outputs the pixels and then begins the evaluation/fetch/select cycle again. 
+
+The output is written to an array holding the frame buffer which the console is able to output to the display.
