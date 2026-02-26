@@ -39,3 +39,8 @@ We implement the Picture Processing Unit as four classes. The PPU class defines 
 The Scanline class represent the work that the NES does to prepare to draw the NEXT row of pixels on the screen. The NES can have a backdrop color, pixels from background images, and pixels from up to 8 sprites on each scanline. When the PPU steps, it evaluates the sprites that intersect with the scanline, fetches those that hit, and selects to render the pixels of those sprites that correspond to exactly that scanline within the sprite itself. On the next scanline, it outputs the pixels and then begins the evaluation/fetch/select cycle again. 
 
 The output is written to an array holding the frame buffer which the console is able to output to the display.
+
+Like the NES, we implement rendering scanlines (1-239) and non-rendering scantiness, which include the important vblank scanlines which allow for game operations to occur without causing visible glitching. 
+
+## Tests
+The ppu_tests target implements important, basic tests to evaluate the implementation of the PPU. PPU reset functionality, sprite flipping, and vblank behaviors are evaluated in current in-house tests. We rely on the famous Blaarg PPU tests from [NES Dev Wiki](https://www.nesdev.org/wiki/Emulator_tests#PPU_Tests) for more robust testing.
