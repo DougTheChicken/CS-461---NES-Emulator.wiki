@@ -33,7 +33,7 @@ The graphics processor used in the NES. This hardware is responsible for renderi
 
 > * Internal Latches: Implementation of the w (write toggle), v (current VRAM address), and t (temporary VRAM address) registers essential for [PPU scrolling](https://www.nesdev.org/wiki/PPU_scrolling) logic.
 
-* Class Structure
+## Class Structure
 We implement the Picture Processing Unit as four classes. The PPU class defines its step function, reset, and. register reads and writes, including its indirect CPU interface and its bus read and write functions. The CPU reads and writes to Memory and the PPU consumes its instructions via Memory, not through a closely-coupled relationship with the CPU. The PPU is capable of declaring a non-maskable interrupt for the CPU to handle. 
 
 The Scanline class represent the work that the NES does to prepare to draw the NEXT row of pixels on the screen. The NES can have a backdrop color, pixels from background images, and pixels from up to 8 sprites on each scanline. When the PPU steps, it evaluates the sprites that intersect with the scanline, fetches those that hit, and selects to render the pixels of those sprites that correspond to exactly that scanline within the sprite itself. On the next scanline, it outputs the pixels and then begins the evaluation/fetch/select cycle again. 
