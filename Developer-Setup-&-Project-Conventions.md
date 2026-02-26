@@ -81,7 +81,7 @@ cmake-build-debug/nes_emu tests/test_roms/nestest/nestest.nes
 ### Windows
 PowerShell:
 ```pwsh
-./build/src/Release/nes_emu.exe tests/test_roms/nestest/nestest.nes
+./build/Release/nes_emu.exe tests/test_roms/nestest/nestest.nes
 ```
 
 ## Repo layout (conventions)
