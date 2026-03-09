@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-10 | Status: Draft_
+_Owner: TBD | Last updated: 2026-03-09 | Status: Draft_
 
 # Decision Log (short design notes)
 
@@ -22,6 +22,19 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 ---
 
 ## Entries
+
+### 2026-02-14 — Framework shift
+- **Owner:** TBD
+- **Question:** Should the UI be rewritten and overhauled to use Qt to enable menubar functionality?
+- **Options considered:**  
+  A) Yes  
+  B) No  
+  C) Maybe in the future?
+- **Decision:** B) No
+- **Why:** This is too large of a framework shift and would also break our dependencies, which we laid out at the start of the term.
+- **Consequences:** All emulator functions need to be handled via keybinds rather then a clickable UI.
+
+---
 
 ### 2026-01-10 — Sprint Structure and Scope
 - **Owner:** TBD
