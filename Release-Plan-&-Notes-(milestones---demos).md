@@ -32,7 +32,7 @@ _Owner: Theodore Morgan | Last updated: 2026-02-05 | Status: Final_
 **Known issues**
 - Use is limited and not fully used in main program due to CPU not being finished
 
-### CPU component implementation finished (100% accurate emulation of instructions) — In progress (Target: 2026-02-12)
+### CPU component implementation finished (100% accurate emulation of instructions) — Done! (Target: 2026-02-12)
 **What’s new**
 - CPU class and all associated functions are fully implemented
 - CPU class is added to main program loop and called where needed
@@ -49,7 +49,7 @@ _Owner: Theodore Morgan | Last updated: 2026-02-05 | Status: Final_
 **Known issues**
 - N/A
 
-### APU component implementation finished — In progress (Target: 2026-02-12)
+### APU component implementation finished — Done! (Target: 2026-02-12)
 **What’s new**
 - APU class and all associated functions are fully implemented
 - APU class is added to main program loop and called where needed
@@ -63,7 +63,7 @@ _Owner: Theodore Morgan | Last updated: 2026-02-05 | Status: Final_
 4. Run test ROM to verify full accuracy
 
 **Known issues**
-- Only partially implemented right now. More work needs to be done to finish it on time.
+- Mostly implemented right now with small bugs affecting time squishing. More work needs to be done in polishing stadge.
 
 ## Demo readiness checklist (per milestone)
 - [x] Tests passing
