@@ -39,3 +39,6 @@ cmake --build build --config Release
 ./build/src/Release/nes_emu.exe
 ./build/tests/Release/tests.exe
 ```
+
+## User Guide
+[nes_emulator_user_guide.pdf](https://github.com/user-attachments/files/25840938/nes_emulator_user_guide.pdf)
