@@ -2,7 +2,7 @@
 
 ## Start Here
 - [Home](<Home>)
-
+- [Download Distribution](Distribution)
 - [Project Overview & Goals](<Project Overview & Goals>)
 - [Team Standards for Development](<Team Standards for Development>)
 - [Requirements & Scope](<Requirements & Scope>)
