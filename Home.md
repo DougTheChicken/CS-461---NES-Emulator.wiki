@@ -7,3 +7,6 @@ This NES emulator is a project for Oregon State University's 2025-2026 Computer 
 
 - [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
   - How to get started building and running NES Emulator
+
+- [Alpha Distribution](Distribution)
+  - How to download and launch the emulator to play your game ROMs
