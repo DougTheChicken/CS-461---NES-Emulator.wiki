@@ -18,6 +18,7 @@
 - [Development Team](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Development-Team)
 - [Installation](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Installation)
 - [Emulated Hardware](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Emulated-Hardware)
+- [Keyboard Controls](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Keyboard-Mapping-&-2%E2%80%90Player-Layout)
 - [Central Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Central-Processing-Unit)
 - [Audio Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Audio-Processing-Unit-(APU))
 - [Picture Processing Unit](https://github.com/DougTheChicken/CS-461---NES-Emulator/wiki/Picture-Processing-Unit)
